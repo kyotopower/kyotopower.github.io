@@ -13,6 +13,7 @@
       html {
         min-height: 100%;
         overflow-y: scroll;
+        scroll-behavior: smooth;
       }
 
       body {
@@ -21,7 +22,7 @@
         min-height: 120vh;
         margin: 0;
         padding: 28px 24px 60px;
-        background: #171614;
+        background: #232136;
         color: #ffffff;
         font-family: "Spectral", Georgia, serif;
         font-size: 18px;
@@ -38,33 +39,40 @@
 
       .site-nav {
         display: flex;
-        flex-wrap: wrap;
-        gap: 26px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
         width: min(100%, 760px);
         margin: 0 auto 68px;
-        padding: 0 0 12px;
-        border-bottom: 1px solid #3d3934;
+        padding: 8px;
+        border: 1px solid #35322e;
+        border-radius: 12px;
+        background: #211f1c;
         font-size: 0.82em;
       }
 
       .site-nav a {
-        color: #ffffff;
+        padding: 7px 12px;
+        border-radius: 7px;
+        color: #c4c4bf;
         text-decoration: none;
+        transition: background-color 160ms ease, color 160ms ease;
       }
 
       .site-nav a:hover,
       .site-nav a:focus-visible {
-        color: #d4c7aa;
-        text-decoration: underline;
-        text-underline-offset: 4px;
+        background: #35322e;
+        color: #ffffff;
+        outline: none;
       }
 
       .title {
         max-width: 700px;
         margin: 0 auto 16px;
-        color: #ffffff;
+        color: #E0DEF4;
         font-family: "Cormorant", "Cormorant Garamond", Georgia, serif;
-        font-size: clamp(2rem, 5vw, 3.25rem);
+        font-size: clamp(2.5rem, 7vw, 4.5rem);
         font-weight: 400;
         line-height: 1.16;
         text-align: center;
@@ -73,23 +81,31 @@
 
       .subtitle {
         margin: 0 0 24px;
-        color: #ffffff;
+        color: #CFCBF5;
         font-size: 0.9em;
         text-align: center;
       }
 
+      .introduction {
+        margin: 0 auto 32px;
+        color: #CFCBF5;
+        font-size: 0.9em;
+        text-align: left;
+      }
+
       .small-subtext {
         margin: 0 0 44px;
-        color: #92928b;
+        color: #9894C0;
         font-size: 0.7em;
         line-height: 1.45;
         text-align: center;
       }
 
       .bottom-heading {
-        margin: auto 0 0;
-        padding-top: 40px;
-        color: #171614;
+        margin: 80px 0 24px;
+        color: #E0DEF4;
+        font-size: clamp(2.5rem, 7vw, 4.5rem);
+        font-weight: 400;
         text-align: center;
       }
 
@@ -102,7 +118,7 @@
 
       .info-section h2 {
         margin: 0;
-        color: #ffffff;
+        color: #E0DEF4;
         font-family: "Cormorant", "Cormorant Garamond", Georgia, serif;
         font-size: 1.6em;
         font-weight: 400;
@@ -133,6 +149,16 @@
         border-top: 1px solid #3d3934;
       }
 
+      .solution-list {
+        margin: 12px 0 0;
+        padding-left: 1.4em;
+        color: #9894C0;
+      }
+
+      .solution-list li + li {
+        margin-top: 10px;
+      }
+
       @media (max-width: 600px) {
         body {
           padding: 20px 18px 40px;
@@ -140,7 +166,7 @@
         }
 
         .site-nav {
-          gap: 18px;
+          gap: 2px;
           margin-bottom: 48px;
         }
 
@@ -153,20 +179,34 @@
   </head>
   <body>
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="index.html">Homepage</a>
-      <a href="focus.html">Our Chosen Focus Problem</a>
-      <a href="root-cause-analysis.html">Root Cause Analysis</a>
-      <a href="solutions.html">Proposed Solutions</a>
-      <a href="research-and-references.html">Research and References</a>
+      <a href="index.html#home">Introduction</a>
+      <a href="index.html#lack-of-data-security-awareness">Focus Problem and Analysis</a>
+      <a href="#solutions">Proposed Solutions</a>
     </nav>
     <main>
       <section id="home" aria-label="Homepage">
       <h1 class="title">What will happen when we have no security awareness between our datas?</h1>
       <p class="subtitle">Presented by: Group 4 of TLE IPBA</p>
       <p class="small-subtext">Apollo Miguel Roque<br />Audrey Ellise<br />Aika Mayor<br />Charlene Lansangan<br />Jolen Sanjuan<br />Reese Mijares Veronica<br />Crishyoane Philip Fusana</p>
-
+      <p class="introduction">In an increasingly digital world, our personal and professional data is constantly at risk from cyber threats. Cybersecurity awareness is the understanding of these risks and the knowledge needed to protect our information online. It is the first and most essential step in preventing data breaches, financial loss, and identity theft. As the International Telecommunication Union explains, cybersecurity awareness empowers individuals to recognize and avoid threats like phishing and social engineering, turning people from potential vulnerabilities into an effective line of defense. Without this awareness, even the most advanced security systems cannot fully protect us.</p>
+      <p class="introduction">When we have no security awareness about data, we become more vulnerable to online threats such as hacking, scams, and identity theft. Our personal information, passwords, and private files may be stolen or shared without our permission. This can cause problems and put our privacy at risk. That is why we should always be careful when sharing information online and use strong passwords to protect our data. At last, people should really understand how to successfully protect their data. And individuals should also be cautious on the internet and refrain from engaging with suspicious links. Strong passwords and secure storage of data are ways that can help an individual to do this. If people are both responsible and knowledgeable then they can contribute to ensuring that the internet is a more secure environment for all, but first we need to assess the main problem and think of a solution to these problems.</p>
+      <h2 class="bottom-heading" id="lack-of-data-security-awareness">Lack of Data Security Awareness</h2>
+      <p class="introduction">When we lack the awareness of our own data, it could pose a serious harm to the data we have, affecting the private files we have and the security of it to be damned. This can cause problems and put our privacy at risk. That is why we should always be careful when sharing information online and use strong passwords to protect our data. A stolen account can also be used to impersonate us, contact our friends and family, or access other accounts that use the same password. Learning to recognize suspicious messages, protecting our login details, and keeping our devices and apps updated can help prevent these problems. By building good online habits, we can better protect our privacy and help create a safer digital environment for everyone.</p>
+      <p class="introduction">But it is not only people who are unfamiliar with technology who mishandle private information. Common habits, such as clicking on phishing links, reusing passwords, and sharing sensitive details without checking who will receive them, can put data at risk. These behaviors may seem normal when safe habits are not taught or made part of a person’s daily routine, the problem can also affect employees too, including IT workers who handle important systems and information. Without proper training and clear security procedures, one careless action such as opening a suspicious attachment or using a weak password could expose personal or organizational data. A way for IT workers to handle this is to use MFA (multi-factor authentication). Multi-factor Authentication asks you things that you recall of what you know about your password or such, examples of it are fingerprint scanning and authentication codes. </p>
+      <section class="info-section" id="solutions" aria-labelledby="solution-heading">
+        <h2 id="solution-heading">Solutions</h2>
+        <ul class="solution-list">
+          <li>Use strong passwords that combine uppercase and lowercase letters, numbers, and symbols.</li>
+          <li>Learn to spot phishing emails and messages. Check sender addresses, look for spelling errors, and never click suspicious links.</li>
+          <li>Verify who you are talking to before sending money or sharing personal details.</li>
+          <li>Turn on two-factor authentication whenever it is available to add an extra layer of security to your accounts.</li>
+          <li>Avoid sharing your password or any information about your account.</li>
+          <li>Back up your important files from time to time so you have copies even if your device is hacked.</li>
+          <li>Be careful when connecting to public Wi-Fi, as these networks are often unsafe for accessing private accounts.</li>
+          <li>Update every app regularly and use antivirus software to help fix security vulnerabilities.</li>
+        </ul>
       </section>
-      <h2 class="bottom-heading">Hi</h2>
+      </section>
     </main>
   </body>
 </html>
